@@ -1,0 +1,23 @@
+{
+    "editor.formatOnSave": true,
+    "prettier.tabWidth": 2,
+    "prettier.printWidth": 100,
+    "editor.fontSize": 15,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "always",
+        "source.fixAll.prettier": "always",
+        "source.organizeImports": "always"
+    },
+    "eslint.validate": [
+        "javascript",
+        "typescript",
+        "typescriptreact",
+        "json",
+        "graphql"
+    ],
+    "eslint.run": "onType",
+    "typescript.preferences.importModuleSpecifier": "relative",
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "files.eol": "\n",
+}
